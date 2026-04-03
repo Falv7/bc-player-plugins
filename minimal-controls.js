@@ -1,4 +1,4 @@
-videojs.registerPlugin('bbwControls', function() {
+videojs.registerPlugin('minimalControls', function() {
   var style = document.createElement('style');
   style.textContent = [
     '.video-js .vjs-control-bar {',
